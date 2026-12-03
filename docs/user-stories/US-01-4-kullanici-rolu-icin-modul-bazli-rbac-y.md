@@ -18,10 +18,5 @@
 ## Test Senaryosu
 
 | Adım | Beklenen sonuç | Gerçek sonuç |
-| --- | --- | --- |
-| 1. | | |
-| 2. | | |
 
-## Notlar
 
-Bu dosya SCRUM-33 ile eşleşir. Commit mesajlarında `SCRUM-33` anahtarını kullanın.
