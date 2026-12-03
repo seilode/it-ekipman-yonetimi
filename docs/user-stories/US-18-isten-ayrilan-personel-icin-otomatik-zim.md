@@ -10,12 +10,12 @@
 
 ## User Story
 
-[Jira'daki "... olarak, ... istiyorum, çünkü ..." cümlesini buraya kopyalayın.]
+Bir IT Varlık Sorumlusu olarak, durumu "İşten Ayrılıyor / Pasif" olarak işaretlenen bir çalışanın üzerinde hâlâ iade edilmemiş zimmetli cihaz veya aktif lisans varsa sistemin kırmızı alarm vermesini istiyorum, çünkü personel kurumdan ayrılmadan tüm donanımları eksiksiz geri alıp erişimlerini kapatmalıyım.
 
 ## Kabul Kriterleri
 
-- [ ] [Jira'daki kabul kriteri 1]
-- [ ] [Jira'daki kabul kriteri 2]
+- [ ] Given üzerinde 2 aktif zimmetli ekipman bulunan bir çalışan için "İşten Ayrılış (Offboarding)" süreci tetiklendiğinde, When iade durumu kontrol edildiğinde, Then sistem çalışanın kaydında ve IT uyarı panelinde "İlişik Kesme Engeli: 2 Açık Zimmet Var" kırmızı alarmı gösterir.
+- [ ] Given açık zimmetli tüm cihazların iadesi sisteme girildiğinde, When tekrar kontrol edildiğinde, Then kırmızı alarm kalkar ve "Zimmet İlişiği Kesildi — Onaylı" belgesi üretilebilir hale gelir.
 - [ ] Hatalı durum: [geçersiz giriş veya yetkisiz erişimde ne olur]
 
 ## Test Senaryosu
