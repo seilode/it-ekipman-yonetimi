@@ -8,9 +8,6 @@
 | Sprint | Sprint 1 |
 | Atanan | Selin |
 
-## User Story
-
-[Jira'daki "... olarak, ... istiyorum, çünkü ..." cümlesini buraya kopyalayın.]
 
 ## Kabul Kriterleri
 
