@@ -10,12 +10,13 @@
 
 ## User Story
 
-[Jira'daki "... olarak, ... istiyorum, çünkü ..." cümlesini buraya kopyalayın.]
+Bir Mali İşler / IT Yöneticisi olarak, envanterdeki donanımların alış maliyeti, ekonomik ömür (ör. 3 veya 5 yıl) ve hurda değeri üzerinden yıllık doğrusal amortisman tutarlarını ve güncel net defter değerlerini raporlamak istiyorum, çünkü yenileme bütçesini ve muhasebe değerlemelerini doğru planlamalıyım.
 
 ## Kabul Kriterleri
 
-- [ ] [Jira'daki kabul kriteri 1]
-- [ ] [Jira'daki kabul kriteri 2]
+- [ ] Given alış maliyeti 30.000 TL, hurda değeri 0 TL ve ekonomik ömrü 3 yıl olan bir dizüstü bilgisayar kaydedildiğinde, When amortisman raporu çalıştırıldığında, Then sistem yıllık amortismanı (30.000 - 0) / 3 = 10.000 TL olarak hesaplar ve geçen süreye göre güncel net defter değerini listeler.
+
+- [ ] Given ekonomik ömrünü tamamlamış bir ekipman raporda görüntülendiğinde, When net defter değeri hesaplandığında, Then değer hurda değerinin altına düşmez (negatif defter değeri oluşmaz).
 - [ ] Hatalı durum: [geçersiz giriş veya yetkisiz erişimde ne olur]
 
 ## Test Senaryosu
