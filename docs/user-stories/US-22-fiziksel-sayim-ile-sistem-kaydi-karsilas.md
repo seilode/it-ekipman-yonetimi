@@ -10,12 +10,13 @@
 
 ## User Story
 
-[Jira'daki "... olarak, ... istiyorum, çünkü ..." cümlesini buraya kopyalayın.]
+Bir IT Varlık Sorumlusu olarak, saha sayımında QR/barkod ile okutulan veya listelenen fiziksel cihaz listesini sistemdeki "Stokta/Zimmetli" kayıtlarla karşılaştırıp kayıp veya yeri değişmiş varlıkları gösteren uyuşmazlık raporu almak istiyorum, çünkü envanter doğruluğunu denetlemeliyim.
 
 ## Kabul Kriterleri
 
-- [ ] [Jira'daki kabul kriteri 1]
-- [ ] [Jira'daki kabul kriteri 2]
+- [ ] Given sistemde kayıtlı 50 cihaz varken sahada 48 cihazın seri numarası okutulup sayım listesi yüklendiğinde, When "Mutabakat Raporu Oluştur" butonuna basıldığında, Then eşleşen 48 cihaz "Doğrulandı", okutulmayan 2 cihaz ise "Sayımda Bulunamadı / Kayıp Riski" olarak raporlanır.
+
+- [ ] Given sistemde "Stokta" görünen bir cihaz fiziksel sayımda farklı bir departmanda tespit edildiğinde, When rapor üretildiğinde, Then sistem lokasyon/durum uyuşmazlığını ayrı bir satırda vurgular.
 - [ ] Hatalı durum: [geçersiz giriş veya yetkisiz erişimde ne olur]
 
 ## Test Senaryosu
