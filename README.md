@@ -1,0 +1,1 @@
+# it-ekipman-yonetimi
