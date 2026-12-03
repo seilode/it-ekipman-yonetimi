@@ -10,12 +10,13 @@
 
 ## User Story
 
-[Jira'daki "... olarak, ... istiyorum, çünkü ..." cümlesini buraya kopyalayın.]
+Bir Bilgi Güvenliği ve KVKK Denetçisi olarak, sistemde yapılan tüm ekleme, güncelleme, zimmetleme ve silme işlemlerinin kullanıcı, zaman damgası ve eski/yeni değerleriyle kaydedilmesini istiyorum, çünkü olası bir veri sızıntısında veya envanter kaybında geriye dönük iz sürebilmeliyim.
 
 ## Kabul Kriterleri
 
-- [ ] [Jira'daki kabul kriteri 1]
-- [ ] [Jira'daki kabul kriteri 2]
+- [ ] Given bir kullanıcı ekipman kaydını güncellediğinde veya zimmet atadığında, When işlem kaydedildiğinde, Then Audit Log tablosuna kullanıcı, tarih-saat, işlem türü ve eski/yeni değer otomatik yazılır.
+
+- [ ] Given herhangi bir kullanıcı log ekranını açtığında, When bir log satırını silmeye veya değiştirmeye çalıştığında, Then sistem izin vermez (salt okunur).
 - [ ] Hatalı durum: [geçersiz giriş veya yetkisiz erişimde ne olur]
 
 ## Test Senaryosu
