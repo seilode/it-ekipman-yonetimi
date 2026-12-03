@@ -10,16 +10,16 @@ Bu repo projenin yönetim çıktılarını sürüm kontrolüyle tutar: user stor
 
 | Üye | Epic sorumluluğu | Product Owner | Scrum Master |
 | --- | --- | --- | --- |
-| Selin | EPİC-2 Envanter ve Yaşam Döngüsü | Sprint 3 (1. yarı) | Sprint 2 |
-| Sude (Zeynep Sude) | EPİC-4 Raporlama ve Doğrulama | Sprint 3 (2. yarı) | Sprint 3 (1. yarı) |
-| Esma | EPİC-1 Kimlik, Yetki ve Güvenlik | Sprint 2 | Sprint 1 |
-| Bahar | EPİC-3 Talep, Onay ve Zimmet | Sprint 1 | Sprint 0 |
-| Ece | EPİC-5 Rezervasyon ve Kapasite | Sprint 4 | Sprint 3 (2. yarı) |
-| Sena | EPİC-6 Bakım, Garanti ve Tedarik | Sprint 0 | Sprint 4 |
+| Selin | EPİC-2 IT Ekipman Envanter ve Yaşam Döngüsü (ISO 19770) | Sprint 3 (1. yarı) | Sprint 2 |
+| Sude (Zeynep Sude) | EPİC-4 Raporlama, Amortisman, Uyarı ve Denetim Analitiği | Sprint 3 (2. yarı) | Sprint 3 (1. yarı) |
+| Esma | EPİC-1 Kimlik, Rol Yetkilendirme ve KVKK Altyapısı | Sprint 2 | Sprint 1 |
+| Bahar | EPİC-3 Talep, Onay İş Akışı ve Zimmet/Kaynak Planlama | Sprint 1 | Sprint 0 |
+| Ece | EPİC-5 Paylaşımlı Kaynak Rezervasyonu ve Self-Servis Portalı | Sprint 4 | Sprint 3 (2. yarı) |
+| Sena | EPİC-6 Bakım, Garanti, Kritik Stok Uyarıları ve Hurda Yönetimi | Sprint 0 | Sprint 4 |
 
 ## Kullanıcı rolleri
 
-IT Yöneticisi · Departman Yöneticisi · Standart Kullanıcı (Personel) · Denetçi
+Sistem Yöneticisi · IT Varlık Sorumlusu · Departman Yöneticisi · Standart Çalışan
 
 ## Sprint özeti
 
@@ -32,7 +32,7 @@ IT Yöneticisi · Departman Yöneticisi · Standart Kullanıcı (Personel) · De
 | Sprint 4 | 12–19 Kasım | 27 SP | 27 SP |
 | **Toplam** | | **120 SP** | **120 SP** |
 
-6 Epic · 24 User Story · 6 Bug · 7 Task
+6 Epic · 24 User Story · 6 Bug · 7 Task (3'ü kriz simülasyonu)
 
 ## Bağlantılar
 
