@@ -19,5 +19,5 @@ Standart Çalışan kendi zimmet tutanağını açar (/handover/pdf/104), adres 
 Sistem 403 dönmeli; ancak başka personele ait zimmet PDF'i görüntüleniyor.
 
 ## Çözüm
+Düzeltme: Zimmet PDF isteğine sunucu tarafında sahiplik kontrolü eklendi. İsteyen kullanıcı tutanağın sahibi veya yetkili rol değilse sistem 403 Yetkisiz Erişim döndürüyor ve olay Audit Log'a yazılıyor. Düzeltme hotfix sürecinden geçti (TASK-06).
 
-[Hatanın nasıl düzeltildiğini ve kimin doğruladığını yazın.]
