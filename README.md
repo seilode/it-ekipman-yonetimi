@@ -65,3 +65,6 @@ docs/
 design/           Ekran taslakları
 ```
 
+## Yapay zekâ kullanım beyanı
+
+Projede yapay zekâ araçları şu yerlerde kullanılmıştır: Google Gemini (Jira Timeline kullanımı için yönlendirme), Claude (sprint rapor taslakları, repo iskeleti, README ve CI dosyası). Tüm içerik ekip tarafından kontrol edilmiş ve düzenlenmiştir.
