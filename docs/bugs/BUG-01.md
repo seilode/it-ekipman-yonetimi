@@ -20,4 +20,4 @@
 
 ## Çözüm
 
-Düzeltme: Rezervasyon kaydı işlem kilidiyle yapılır; aynı kaynak ve saat için ikinci istek "Bu saat aralığı dolu" uyarısı alır. · Düzelten: Bahar · Doğrulayan: [doğrulayan kişi], 08.12.2026
+Düzeltme: Rezervasyon kaydı işlem kilidiyle yapılır; aynı kaynak ve saat için ikinci istek "Bu saat aralığı dolu" uyarısı alır. · Düzelten: Bahar · Doğrulayan: Sena, 10 Kasım 2026
