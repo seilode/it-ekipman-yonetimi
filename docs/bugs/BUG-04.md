@@ -20,4 +20,6 @@ Tam 1 yıllık amortisman hesaplanmalı; gün sayısı sabit 365 alındığı i�
 
 ## Çözüm
 
-[Hatanın nasıl düzeltildiğini ve kimin doğruladığını yazın.]
+Düzeltme: Amortisman hesabında gün sayısı sabit 365 yerine ilgili yılın gerçek gün sayısıyla (365 veya 366) hesaplanıyor. 01.01.2024 tarihli cihazda 31.12.2024 itibarıyla tam 1 yıllık amortisman çıkıyor.
+
+Düzelten: Esma · Doğrulayan: Selin, 17 Kasım 2026
