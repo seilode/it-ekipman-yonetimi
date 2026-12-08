@@ -32,7 +32,7 @@ Jira: SCRUM-60 · Sprint 2 (Jira kaydında Sprint 4) · Sorumlu: Bahar
 ## 4. Karar
 
 - *Kurul:* Esma (PO), Selin (SM), Bahar (talebi analiz eden)
-- *Toplantı:* 10 Kasım 2026
+- *Toplantı:* 3 Kasım 2026
 - *Karar:* Kısmi kabul
 - *4A stratejisi:* Mitigate. Özellik ikiye bölündü; riskin etkisi azaltıldı.
 - *Uygulama:* MVP (sistem duyurularının tek kurumsal sosyal medya hesabında paylaşılması, ~5 SP) Product Backlog'un en üstüne alındı. Çoklu kanal ve otomatik paylaşım (~8 SP) sonraki sürüme bırakıldı. Sprint 2 kapsamı değişmedi.
