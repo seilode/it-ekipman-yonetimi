@@ -64,4 +64,5 @@ docs/
   final/          Final rapor ve sunum
 design/           Ekran taslakları
 ```
-
+Yapay zekâ kullanım beyanı
+Projede yapay zeka araçları şu şekilde kullanıldı: Google Gemini (Jira Timeline kullanımı için yönlendirme), Claude (sprint rapor özetleri, bu raporun ayrıntıları, README ve CI dosyası). Tüm içerik ekibi tarafından kontrol edilmiş ve düzenlenmiştir.
