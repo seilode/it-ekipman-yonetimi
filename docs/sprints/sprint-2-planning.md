@@ -26,6 +26,6 @@ Standart Çalışanın katalogdan gerekçeli talep açıp Departman Yöneticisin
 
 ## Notlar
 
-- **Ek işler:** TASK-04 Kriz Simülasyonu 1, kapsam değişikliği talebi CR-01 (Bahar). Risk kaydı güncellemesi (Esma, PO olarak). Not: TASK-04 Jira'ya toplu girişte yanlışlıkla Sprint 4'e kaydedilmiştir.
-- **Risk yönetimi:** Sprint 0'daki risk kaydı (TASK-03) bu sprintte yeniden puanlandı. Yüksek riskler (skor ≥ 12): KVKK ihlali (15), kapsam değişikliği (12), toplu aktarımda bozuk veri (12), SM'nin 9 SP geliştirme yükü (12), vize haftası (12).
-- **Kalite güvence kuralları:** (1) Kabul kriterleri PO onayı olmadan sprinte girmez. (2) Her kriter bir test senaryosuna dönüşür, olumsuz durum mutlaka test edilir. (3) Test eden kişi story'yi yazandan farklıdır. (4) Hata Jira'da story, severity, adımlar ve beklenen/gerçekleşen ile açılır. (5) Açık High/Highest bug varken story Done sayılmaz.
+- *Ek işler:* TASK-04 Kriz Simülasyonu 1: müşteriden gelen acil sosyal medya entegrasyonu talebi (CR-01, Bahar). Risk kaydının güncellenmesi (Esma, PO olarak). Not: TASK-04, Jira'ya toplu girişte yanlışlıkla Sprint 4'e kaydedildi.
+- *Risk yönetimi:* Sprint 0'da hazırlanan risk kaydı (TASK-03) bu sprintte yeniden puanlandı ve 10 riske çıkarıldı; her riske 4A stratejisi verildi. Yüksek riskler (skor ≥ 12): KVKK ihlali (15), kapsam değişikliği (12), toplu aktarımda bozuk veri (12), PO/SM'nin geliştirme yükü (12), vize haftası (12), KVKK gereksinimlerinin netleşmemesi (12).
+- *Kalite güvence kuralları:* (1) Kabul kriterleri PO onayı olmadan sprinte girmez. (2) Her kriter bir test senaryosuna dönüşür, olumsuz durum mutlaka test edilir. (3) Test eden kişi story'yi yazandan farklıdır. (4) Hata Jira'da story, severity, adımlar ve beklenen/gerçekleşen ile açılır. (5) Açık High/Highest bug varken story Done sayılmaz.
