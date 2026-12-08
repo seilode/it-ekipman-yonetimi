@@ -6,7 +6,7 @@ Sprint 3 – Rezervasyon, Bakım ve Uyarılar, Konfigürasyon Yönetimi, PO/SM R
 
 | Tarih | Üye | Ne yaptım? | Ne yapacağım? | Engel |
 | --- | --- | --- | --- | --- |
-| 5 Kas | Selin (PO) | Sprint hedefini anlattım, CR-01 sonrası US-15 kriterlerini onayladım | US-10 ve US-19'u gözden geçireceğim | Yok |
+| 5 Kas | Selin (PO) | Sprint hedefini anlattım, CR-01 MVP'sini Product Backlog'un en üstüne aldım  | US-10 ve US-19'u gözden geçireceğim | Yok |
 | 5 Kas | Sude (SM) | Sprint 3'ü başlattım | US-19 TCO formülünü çıkaracağım | Yok |
 | 5 Kas | Bahar | US-15 takvim ve çakışma kuralını yazmaya başladım | Takvim ekranını bitireceğim | Yok |
 | 5 Kas | Esma | Güvenlik test senaryolarını yazdım (yetki, URL manipülasyonu) | Testleri çalıştıracağım | Yok |
