@@ -6,7 +6,7 @@ Sprint 0 – Hazırlık
 
 ## Sonuç
 
-Planlanan 3 görev (TASK-01, 02, 03) tamamlandı; 6 Epic ve 24 user story (120 SP) Jira'da hazır. Timeline'da 10 bağımlılık tanımlandı.
+Planlanan 3 görev (TASK-01, 02, 03) tamamlandı; 6 Epic ve 24 user story (120 SP) Product Backlog'da hazır (Jira'ya 27 Kasım'da toplu olarak girildi). Timeline'da 10 bağımlılık tanımlandı.
 
 ## Tamamlanan işler
 

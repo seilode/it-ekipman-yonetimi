@@ -20,4 +20,6 @@ Bitiş tarihi tam 30 gün sonrası olan lisans oluşturulur, Uyarı Merkezi aç�
 
 ## Çözüm
 
-[Hatanın nasıl düzeltildiğini ve kimin doğruladığını yazın.]
+Düzeltme: Uyarı sorgusundaki `< 30` koşulu `<= 30` olarak değiştirildi; bitişine tam 30 gün kalan kayıtlar artık uyarı listesinde görünüyor.
+
+Düzelten: Sena · Doğrulayan: Esma, 11 Kasım 2026
