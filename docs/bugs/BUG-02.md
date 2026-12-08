@@ -20,4 +20,6 @@ Karakterler düzgün kaydedilmeli; ancak "M?hendislik", "A? Cihaz?" şeklinde bo
 
 ## Çözüm
 
-[Hatanın nasıl düzeltildiğini ve kimin doğruladığını yazın.]
+Düzeltme: İçe aktarma sırasında dosyanın kodlaması algılanıp Windows-1254'ten UTF-8'e dönüştürülüyor; indirilen örnek şablon UTF-8 olarak veriliyor. "Mühendislik" ve "Ağ Cihazı" artık bozulmadan kaydediliyor.
+
+Düzelten: Selin · Doğrulayan: Sena, 4 Kasım 2026
