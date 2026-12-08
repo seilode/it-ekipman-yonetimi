@@ -31,7 +31,15 @@ Paylaşımlı kaynak rezervasyonunun (US-15) kapsamının genişletilmesi talep 
 3. **CCB kararı:** PO Esma, SM Selin ve Bahar'dan oluşan Değişiklik Kontrol Kurulu talebi değerlendirdi.
 4. **Yeniden planlama:** Sprint 2'nin kapsamı değişmedi; değişiklik US-15'e işlenip Sprint 3'e planlandı. Demir Üçgen ilkesine göre zaman sabit tutuldu.
 
-> [Doldurulacak] CR-01'in tam içeriğini, CCB kararını (kabul / kısmi kabul / ret) ve story point etkisini yazın.
+## Kriz Simülasyonu 2 – Acil sosyal medya entegrasyonu talebi (CR-01, TASK-04)
+
+2 Kasım'da PO, müşterinin pazar analizine dayanarak sisteme 3 hafta içinde sosyal medya entegrasyonu eklenmesini, aksi halde lansmanın yapılamayacağını iletti. Ekip talebi doğrudan sprinte almadı:
+
+1. *Kayıt:* Bahar talebi CR-01 numarasıyla değişiklik talep formuna işledi (TASK-04, SCRUM-60). Risk kaydında R2 (Organizasyonel, O=4, E=3, skor 12) gerçekleşti.
+2. *Etki analizi:* Tam entegrasyon yaklaşık 13 SP. Sprint 3'ün kapasitesi (33 SP) doluydu; 3 hafta gerçekçi değildi.
+3. *Karar (3 Kasım):* PO Esma, SM Selin ve Bahar kısmi kabul kararı verdi. MVP (~5 SP) Product Backlog'un en üstüne alındı; çoklu kanal (~8 SP) sonraki sürüme bırakıldı.
+4. *4A stratejisi:* Mitigate. Sprint 2'nin hedefi değişmedi.
+5. *Paydaş iletişimi:* Müşteriye karar ve gerekçesi yazılı olarak bildirildi.
 
 ## Demo notları
 
