@@ -17,7 +17,7 @@ Sprint 3 – Rezervasyon, Bakım ve Uyarılar, Konfigürasyon Yönetimi, PO/SM R
 | Story | Jira | Başlık | SP | Sorumlu |
 | --- | --- | --- | --- | --- |
 | US-10 | SCRUM-45 | Bakım ve onarım kayıtlarının maliyetli takibi | 5 | Sena |
-| US-15 | SCRUM-46 | Çakışma kontrollü kaynak rezervasyonu (CR-01 dahil) | 8 | Bahar |
+| US-15 | SCRUM-46 | Çakışma kontrollü kaynak rezervasyonu  | 8 | Bahar |
 | US-16 | SCRUM-47 | Zimmetlerim ekranı, arıza/iade talebi | 5 | Bahar |
 | US-17 | SCRUM-48 | Kritik stok eşiği uyarısı | 5 | Sena |
 | US-19 | SCRUM-49 | Birim bazlı dağılım ve TCO dashboardu | 5 | Sude |
