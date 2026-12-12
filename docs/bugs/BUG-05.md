@@ -20,4 +20,6 @@ Menü ekrana sığmalı; ancak sağa taşıp "İşlemler" sütununu kapatıyor.
 
 ## Çözüm
 
-[Hatanın nasıl düzeltildiğini ve kimin doğruladığını yazın.]
+Düzeltme: 375 px ve altındaki ekranlar için filtre menüsüne ekran genişliğini aşmayan CSS kuralı (max-width: 100%, sola hizalı konum) eklendi. Menü artık "İşlemler" sütununu kapatmıyor.
+
+Düzelten: Ece · Doğrulayan: Bahar (mobilde test), 5 Kasım 2026
