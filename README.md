@@ -36,15 +36,15 @@ IT Yöneticisi · Departman Yöneticisi · Standart Kullanıcı (Personel) · De
 
 ## Bağlantılar
 
-- Jira: [Jira proje bağlantısı]
-- Trello: [Trello pano bağlantısı]
+- Jira: SCRUM projesi (divalar.atlassian.net)
+- Trello: "Divalar" Kanban panosu
 
 ## Dal stratejisi
 
-- `main`: teslim edilmiş, onaylı sürüm. Doğrudan gönderim kapalı, yalnızca Pull Request ile değişir.
+- `main`: teslim edilmiş, onaylı sürüm. Değişiklikler Pull Request ile gelir.
 - `develop`: çalışmaların birleştirildiği dal.
-- `feature/<kod>-<kısa-ad>`: her story, Epic ya da belge için ayrı dal (örnek: `feature/US-05-ekipman-kaydi`). İş bitince `develop`'a PR açılır.
-- `hotfix/<BUG-kodu>-<kısa-ad>`: kritik hata. `main`'den açılır, hem `main`'e hem `develop`'a birleştirilir.
+- `feature/EPIC-...`: her Epic için ayrı dal. İş bitince `develop`'a PR açılır ve bir arkadaş onaylar.
+- İstisna: kritik güvenlik hatası BUG-03'ün düzeltmesi beklemeden doğrudan `main`'e işlendi (hotfix).
 
 Commit mesajlarında Jira anahtarı yazılır: `SCRUM-36 US-05: kabul kriterleri eklendi`.
 
