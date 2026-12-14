@@ -34,7 +34,19 @@ Sistem Yöneticisi · IT Varlık Sorumlusu · Departman Yöneticisi · Standart 
 
 6 Epic · 24 User Story · 6 Bug · 7 Task (3'ü kriz simülasyonu)
 
+## Bağlantılar
 
+- Jira: SCRUM projesi (divalar.atlassian.net)
+- Trello: "Divalar" Kanban panosu
+
+## Dal stratejisi
+
+- `main`: teslim edilmiş, onaylı sürüm. Değişiklikler Pull Request ile gelir.
+- `develop`: çalışmaların birleştirildiği dal.
+- `feature/EPIC-...`: her Epic için ayrı dal. İş bitince `develop`'a PR açılır ve bir arkadaş onaylar.
+- İstisna: kritik güvenlik hatası BUG-03'ün düzeltmesi beklemeden doğrudan `main`'e işlendi (hotfix).
+
+Commit mesajlarında Jira anahtarı yazılır: `SCRUM-36 US-05: kabul kriterleri eklendi`.
 ## Klasör yapısı
 
 ```
