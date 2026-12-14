@@ -11,7 +11,7 @@ Bu repo projenin yönetim çıktılarını sürüm kontrolüyle tutar: user stor
 | Üye | Epic sorumluluğu | Product Owner | Scrum Master |
 | --- | --- | --- | --- |
 | Selin | EPİC-2 IT Ekipman Envanter ve Yaşam Döngüsü (ISO 19770) | Sprint 3 (1. yarı) | Sprint 2 |
-| Sude (Zeynep Sude) | EPİC-4 Raporlama, Amortisman, Uyarı ve Denetim Analitiği | Sprint 3 (2. yarı) | Sprint 3 (1. yarı) |
+| Zeynep Sude | EPİC-4 Raporlama, Amortisman, Uyarı ve Denetim Analitiği | Sprint 3 (2. yarı) | Sprint 3 (1. yarı) |
 | Esma | EPİC-1 Kimlik, Rol Yetkilendirme ve KVKK Altyapısı | Sprint 2 | Sprint 1 |
 | Bahar | EPİC-3 Talep, Onay İş Akışı ve Zimmet/Kaynak Planlama | Sprint 1 | Sprint 0 |
 | Ece | EPİC-5 Paylaşımlı Kaynak Rezervasyonu ve Self-Servis Portalı | Sprint 4 | Sprint 3 (2. yarı) |
@@ -34,19 +34,6 @@ Sistem Yöneticisi · IT Varlık Sorumlusu · Departman Yöneticisi · Standart 
 
 6 Epic · 24 User Story · 6 Bug · 7 Task (3'ü kriz simülasyonu)
 
-## Bağlantılar
-
-- Jira: [Jira proje bağlantısı]
-- Trello: [Trello pano bağlantısı]
-
-## Dal stratejisi
-
-- `main`: teslim edilmiş, onaylı sürüm. Doğrudan gönderim kapalı, yalnızca Pull Request ile değişir.
-- `develop`: çalışmaların birleştirildiği dal.
-- `feature/<kod>-<kısa-ad>`: her story, Epic ya da belge için ayrı dal (örnek: `feature/US-05-ekipman-kaydi`). İş bitince `develop`'a PR açılır.
-- `hotfix/<BUG-kodu>-<kısa-ad>`: kritik hata. `main`'den açılır, hem `main`'e hem `develop`'a birleştirilir.
-
-Commit mesajlarında Jira anahtarı yazılır: `SCRUM-36 US-05: kabul kriterleri eklendi`.
 
 ## Klasör yapısı
 
