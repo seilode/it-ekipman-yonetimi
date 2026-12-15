@@ -14,13 +14,13 @@ Sprint 2 – Talep-Onay-Zimmet, Risk Yönetimi ve Kalite Güvence
 | 30 Eki | Sena | PDF zimmet tutanağı alanlarını belirledim | Stoktan atama kurallarını yazacağım | Yok |
 | 2 Kas | Esma (PO) | Risk kaydı güncellendi | US-12 ve US-13 kriterlerini onaylayacağım | Yok |
 | 2 Kas | Selin (SM) | CSV şablonunun yarısı bitti | Örnek dosyayla deneyeceğim | Yok |
-| 2 Kas | Bahar | Rezervasyon kapsamında değişiklik talebi geldi (CR-01), formu açtım | Etki analizini hazırlayacağım | Kapsam değişikliği |
+| 2 Kas | Bahar | Müşteriden 3 hafta içinde sosyal medya entegrasyonu talebi geldi (CR-01), formu açtım | Etki analizini hazırlayacağım | Kapsam değişikliği |
 | 2 Kas | Sude | US-13 onay/ret akışı yazıldı | US-12 ile bağlayacağım | Yok |
 | 2 Kas | Ece | US-12 tamam (TLP-XXXX talep numarası) | US-09 QR etiketine geçeceğim | Yok |
 | 2 Kas | Sena | Atama kuralları yazıldı | US-14'ü tamamlayacağım | Yok |
 | 3 Kas | Esma (PO) | CR-01 etki analizini inceledim, CCB toplantısını topladım | CCB kararını backlog'a işleyeceğim | Yok |
 | 3 Kas | Selin (SM) | Windows-1254 dosyada Türkçe karakter bozulması buldum, BUG-02 açtım | BUG-02'yi düzelteceğim | Yok |
-| 3 Kas | Bahar | CCB kararı alındı, US-15 kapsamı güncellendi | Kararı TASK-04'e yazacağım | Yok |
+| 3 Kas | Bahar | CCB kararı alındı: kısmi kabul, özellik ikiye bölündü | Kararı TASK-04'e yazacağım | Yok |
 | 3 Kas | Sude | US-12 ile US-13 bağlandı | Audit log'a onay kaydını kontrol edeceğim | Yok |
 | 3 Kas | Ece | QR etiketi ve toplu etiket PDF'i hazır | Arama ekranını mobilde deneyeceğim | Yok |
 | 3 Kas | Sena | US-14 tamam, PDF tutanak üretiliyor | Selin'e BUG-02 testinde yardım edeceğim | Yok |
