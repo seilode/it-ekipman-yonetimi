@@ -1,6 +1,6 @@
 # IT Ekipman Yönetimi ve Kaynak Planlama Sistemi
 
-Düzce Üniversitesi · YBS 471 Yazılım Yönetimi · 2026-2027 Güz Dönem Projesi
+YBS 471 Yazılım Yönetimi 
 
 Kurumdaki bilgisayar, yazılım lisansı, test cihazı ve toplantı kiti gibi IT varlıklarını kayıttan hurdaya kadar izleyen bir sistemin Agile/Scrum ile yönetimi. Sistem talep, onay ve zimmet süreçlerini dijitalleştirir. Paylaşımlı kaynakların rezervasyonunu planlar, KVKK denetimi için değiştirilemez kayıt tutar.
 
