@@ -11,7 +11,7 @@ Bu repo projenin yönetim çıktılarını sürüm kontrolüyle tutar: user stor
 | Üye | Epic sorumluluğu | Product Owner | Scrum Master |
 | --- | --- | --- | --- |
 | Selin | EPİC-2 IT Ekipman Envanter ve Yaşam Döngüsü (ISO 19770) | Sprint 3 (1. yarı) | Sprint 2 |
-| Sude (Zeynep Sude) | EPİC-4 Raporlama, Amortisman, Uyarı ve Denetim Analitiği | Sprint 3 (2. yarı) | Sprint 3 (1. yarı) |
+| Zeynep Sude | EPİC-4 Raporlama, Amortisman, Uyarı ve Denetim Analitiği | Sprint 3 (2. yarı) | Sprint 3 (1. yarı) |
 | Esma | EPİC-1 Kimlik, Rol Yetkilendirme ve KVKK Altyapısı | Sprint 2 | Sprint 1 |
 | Bahar | EPİC-3 Talep, Onay İş Akışı ve Zimmet/Kaynak Planlama | Sprint 1 | Sprint 0 |
 | Ece | EPİC-5 Paylaşımlı Kaynak Rezervasyonu ve Self-Servis Portalı | Sprint 4 | Sprint 3 (2. yarı) |
@@ -47,7 +47,6 @@ Sistem Yöneticisi · IT Varlık Sorumlusu · Departman Yöneticisi · Standart 
 - İstisna: kritik güvenlik hatası BUG-03'ün düzeltmesi beklemeden doğrudan `main`'e işlendi (hotfix).
 
 Commit mesajlarında Jira anahtarı yazılır: `SCRUM-36 US-05: kabul kriterleri eklendi`.
-
 ## Klasör yapısı
 
 ```
